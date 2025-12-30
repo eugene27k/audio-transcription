@@ -1,0 +1,6 @@
+gradio>=4.20.0
+faster-whisper>=1.0.3
+torch>=2.1.0
+pyannote.audio>=3.1.1
+soundfile>=0.12.1
+numpy>=1.26.0
